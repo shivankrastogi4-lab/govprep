@@ -2,6 +2,66 @@
   "notifications": [
     {
       "category": "Daily CA",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Scrapping dry days will have serious consequences: Kerala bishops",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Health Ministry mandates registration of facilities that administered stem cell therapy for autism before January 30",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Keralam native Rupesh clinches fifth Ironman title",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Gulmarg gondola snag: All tourists safe, services to resume after J&K Cable Corporation submits formal recommendation: Omar",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
       "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
       "source": "News",
       "time": "Today"
@@ -237,66 +297,6 @@
     {
       "category": "Daily CA",
       "title": "Prime Minister’s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Maharashtra FDA tightens rules on packaged drinking water; fake refilling, misleading claims prohibited",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Assam panel recommends shoot-at-sight orders along Bangladesh border to check infiltration",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Uttar Pradesh hikes sugarcane prices; early variety to fetch ₹450 per quintal",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Delimitation Bills: Farooq Abdullah calls MP Engineer Rashid a ‘BJP agent spying on Kashmiris’",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "UPPSC exam protests: Rahul Gandhi backs students’ demand, accuses BJP of attacking reservations",
       "source": "News",
       "time": "Today"
     }
