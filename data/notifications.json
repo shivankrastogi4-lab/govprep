@@ -2,6 +2,54 @@
   "notifications": [
     {
       "category": "Daily CA",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Ex-facie contradiction in information on CJP leader Saurav Das’ place of birth: Passport office to Delhi HC",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "200 SC paddy farmers in Keralam’s Kuttanad get support under AICRIP",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Punjab Congress leader shot dead in Chandigarh",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "DMK president Stalin questions NOC given for construction on Tamil Nadu CM Vijay’s property",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
       "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
       "source": "News",
       "time": "Today"
@@ -249,54 +297,6 @@
     {
       "category": "Daily CA",
       "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Bigger classrooms, adaptive toilets in amended Kerala Education Rules",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Several detained during march seeking Noida DM’s resignation",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Delhi High Court allows Lawrence Bishnoi’s brother to attend father’s funeral virtually from jail",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "KSRTC to introduce non-AC bus service from Bengaluru to Gadag",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Keralam CM promises special projects to tap Malampuzha’s tourism potential",
       "source": "News",
       "time": "Today"
     }
