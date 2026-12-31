@@ -2,6 +2,66 @@
   "notifications": [
     {
       "category": "Daily CA",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "New year ceasefire between Russia and Ukraine appears to hold",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Top 10 most-read articles of The Hindu in 2026",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Madurai Central Prison riot: Normality returns, cells unlocked in remand blocks",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
+      "title": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
+      "source": "News",
+      "time": "Today"
+    },
+    {
+      "category": "Daily CA",
       "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
       "source": "News",
       "time": "Today"
@@ -237,66 +297,6 @@
     {
       "category": "Daily CA",
       "title": "S.C. Chandrahasan, son of Thanthai Chelva and founder of OfERR, dies at 84",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "China warns of global economic chaos over US chip law",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Gondola services in Gulmarg suspended for second day amid snowfall",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "PM pays tributes to Sahibzadas, Mata Gujri on Veer Baal Diwas",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
-      "source": "News",
-      "time": "Today"
-    },
-    {
-      "category": "Daily CA",
-      "title": "Army jawan stabbed to death following road rage incident in Bihar",
       "source": "News",
       "time": "Today"
     }
